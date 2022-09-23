@@ -13,11 +13,11 @@ The methods in this class primarily handle the following aspects of working with
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
 | :--- | :--- | :---
-SpawnPrefab(vector origin, ResourceName resName) | IEntity | Spawns `.et` entity prefab at given coordinate vector, and returns reference to created entity.
-SpawnPrefabOnPlayer(int playerId, ResourceName resName) | IEntity | Same as `SpawnPrefab()` but will spawn entity directly on the player referenced by the playerId.
-DeleteEntity(IEntity ent) | void | Ease of access duplicate of `ESE.DeleteEntity()` seen [here](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/ESE#methods).
-DeleteEntityByRplId(RplId id) | void | Same as `DeleteEntity()` but finds entity based on RplId instead of using a direct reference.
-DisableCollisions(IEntity ent) | void | Disables collisions of entity by destroying it's `Physics` if it has one, otherwise does nothing.
-EnableCollisions(IEntity ent, int layerMask = 0xffffffff) | void | Adds collision to entity if it doesn't have any by creating new `CollisionObject` using given bit mask, leave `layerMask` as default for general use.
-SetMaterial(IEntity ent, ResourceName mat, bool recursive=true) | void | Sets all materials of given entity's `VObject` to the material loaded from `mat`. With `recursive=true` all child entities have their material updated as well.
-RestoreMaterial(IEntity ent, bool recursive) | void | Restores given entity's `VObject` to it's default material by finding the original materials from it's model reference. This can break sometimes with inherited entities however, check the [known issues](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki#known-issues). `recursive=true` restores materials of all child entities too.
+SpawnPrefab (vector origin, ResourceName resName) | IEntity | Spawns `.et` entity prefab at given coordinate vector, and returns reference to created entity.
+SpawnPrefabOnPlayer (int playerId, ResourceName resName) | IEntity | Same as `SpawnPrefab()` but will spawn entity directly on the player referenced by the playerId.
+DeleteEntity (IEntity ent) | void | Ease of access duplicate of `ESE.DeleteEntity()` seen [here](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/ESE#methods).
+DeleteEntityByRplId (RplId id) | void | Same as `DeleteEntity()` but finds entity based on RplId instead of using a direct reference.
+DisableCollisions (IEntity ent) | void | Disables collisions of entity by destroying it's `Physics` if it has one, otherwise does nothing.
+EnableCollisions (IEntity ent, int layerMask = 0xffffffff) | void | Adds collision to entity if it doesn't have any by creating new `CollisionObject` using given bit mask, leave `layerMask` as default for general use.
+SetMaterial (IEntity ent, ResourceName mat, bool recursive=true) | void | Sets all materials of given entity's `VObject` to the material loaded from `mat`. With `recursive=true` all child entities have their material updated as well.
+RestoreMaterial (IEntity ent, bool recursive) | void | Restores given entity's `VObject` to it's default material by finding the original materials from it's model reference. This can break sometimes with inherited entities however, check the [known issues](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki#known-issues). `recursive=true` restores materials of all child entities too.
