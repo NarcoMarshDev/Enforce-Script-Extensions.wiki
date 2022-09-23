@@ -14,14 +14,11 @@ The methods in this class primarily handle the following aspects of working with
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
 | :--- | :--- | :---
-GetAllChildren(IEntity ent) | array\<IEntity\> | Returns array of all child entities of a given `IEntity`, children must have `Hierarchy` component to be found by this method.
-GetAllChildrenByType(IEntity ent, typename childClass) | array\<IEntity\> | Same as `GetAllChildren()` but only returns children that inherit from the given type.
-DeleteEntity(IEntity ent) | void | Deletes given entity server side, replicating to all connected clients.
-GetPlayerEntity(int playerId) | ChimeraCharacter | Finds player character from given player id, returns null is no entity is found.
-GetLocalPlayerEntity() | ChimeraCharacter | Returns current controlled player character on local machine, returns null if no entity is found.
-GetPlayerId(IEntity ent) | int | Returns integer player id from given controlled entity.
-GetCurrentWeapon(ChimeraCharacter player) | BaseWeaponComponent | Returns currently equipped weapon of given player, returns null if no weapon or weapon is holstered.
-HolsterCurrentWeapon(ChimeraCharacter player) | void | Sets given player's current weapon to null, holstering it or doing nothing if no weapon is equipped.
-IsEntityOnScreen(IEntity ent) | bool | Checks if given entity is visible on screen on local machine, returns true if so and false if not or no valid world position for the entity is found. __WIP AND CURRENTLY DISABLED BY DEFAULT__
-FetchMagazines(ChimeraCharacter char, BaseWeaponComponent wep, inout array\<MagazineComponent\> mags) | void (inout) | Finds and outputs all valid magazines matching the given weapon in the inventory of the given character into an array.
-GetAllSiblings(IEntity ent, notnull inout array<IEntity> allSiblings) | void (inout) | Finds and outputs all siblings of a given entity to an array, `Hierarchy` component needed on siblings to be found. __WIP AND CURRENTLY DISABLED BY DEFAULT__
+SpawnPrefab(vector origin, ResourceName resName) | IEntity | Spawns `.et` entity prefab at given coordinate vector, and returns reference to created entity.
+SpawnPrefabOnPlayer(int playerId, ResourceName resName) | IEntity | Same as `SpawnPrefab()` but will spawn entity directly on the player referenced by the playerId.
+DeleteEntity(IEntity ent) | void | Ease of access duplicate of `ESE.DeleteEntity()` seen [here](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/ESE#methods).
+DeleteEntityByRplId(RplId id) | void | Same as `DeleteEntity()` but finds entity based on RplId instead of using a direct reference.
+DisableCollisions(IEntity ent) | void | Disables collisions of entity by destroying it's `Physics` if it has one, otherwise does nothing.
+EnableCollisions(IEntity ent, int layerMask = 0xffffffff) | void | Adds collision to entity if it doesn't have any by creating new `CollisionObject` using given bit mask, leave `layerMask` as default for general use.
+SetMaterial(IEntity ent, ResourceName mat, bool recursive=true) | void | Sets all materials of given entity's `VObject` to the material loaded from `mat`. With `recursive=true` all child entities have their material updated as well.
+RestoreMaterial(IEntity ent, bool recursive) | void | Restores given entity's `VObject` to it's default material by finding the original materials from it's model reference. This can break sometimes with inherited entities however, check the [known issues](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki#known-issues). `recursive=true` restores materials of all child entities too.
