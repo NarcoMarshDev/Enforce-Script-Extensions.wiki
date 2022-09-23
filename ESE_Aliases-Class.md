@@ -17,7 +17,7 @@ Materials | ESE_ALIASES_MATERIALS
 
 # Constants
 ### Weapons
-Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value
 | :--- | :---
 WEP_AK74                |	{FA5C25BF66A53DCF}Prefabs/Weapons/Rifles/AK74/Rifle_AK74.et
 WEP_AK74_GP25           |	{63E8322E2ADD4AA7}Prefabs/Weapons/Rifles/AK74/Rifle_AK74_GP25.et
@@ -46,7 +46,7 @@ WEP_M18_VIOLET          |	{14C1A0F061D9DDEE}Prefabs/Weapons/Grenades/M18/Smoke_M
 WEP_M18_YELLOW          |	{9BBDEE253A16CC66}Prefabs/Weapons/Grenades/M18/Smoke_M18_Yellow.et
 
 ### Attachments
-Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value
 | :--- | :---
 OPTIC_ARTII             |	{D2018EDB1BBF4C88}Prefabs/Weapons/Attachments/Optics/Optic_ARTII.et
 OPTIC_PSO1              |	{C850A33226B8F9C1}Prefabs/Weapons/Attachments/Optics/Optic_PSO1.et
@@ -58,11 +58,11 @@ HGUARD_M16A2            |	{FB1A7F5BC7D935E2}Prefabs/Weapons/Attachments/Handguar
 
 ### Magazines
 Not yet Implemented
-Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value
 | :--- | :---
 
 ### Vehicles
-Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Value
 | :--- | :---
 VEH_M151A2              |	{F649585ABB3706C4}Prefabs/Vehicles/Wheeled/M151A2/M151A2.et
 VEH_M151A2_TRANSPORT    |	{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
