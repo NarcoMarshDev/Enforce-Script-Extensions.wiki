@@ -56,6 +56,36 @@ BAYONET_M9              | ResourceName |	{A4AF9C38A4179880}Prefabs/Weapons/Attac
 BAYONET_6KH4            | ResourceName |	{C7534F7A79EA3331}Prefabs/Weapons/Attachments/Bayonets/Bayonet_6Kh4.et
 HGUARD_M16A2            | ResourceName |	{FB1A7F5BC7D935E2}Prefabs/Weapons/Attachments/Handguards/Handguard_M16A2/Handguard_M16.et
 
+### Magazines
+Not yet Implemented
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Type | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+| :--- | :--- | :---
+
+### Vehicles
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Type | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+| :--- | :--- | :---
+VEH_M151A2              | ResourceName |	"{F649585ABB3706C4}Prefabs/Vehicles/Wheeled/M151A2/M151A2.et
+VEH_M151A2_TRANSPORT    | ResourceName |	{47D94E1193A88497}Prefabs/Vehicles/Wheeled/M151A2/M151A2_transport.et
+VEH_M151A2_M2HB	        | ResourceName |	{F6B23D17D5067C11}Prefabs/Vehicles/Wheeled/M151A2/M151A2_M2HB.et
+VEH_UAZ469              | ResourceName |	{259EE7B78C51B624}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469.et
+VEH_M923A1              | ResourceName |	{9A0D72816DFFDB7F}Prefabs/Vehicles/Wheeled/M923A1/M923A1.et
+VEH_M923A1_TRANSPORT    | ResourceName |	{F1FBD0972FA5FE09}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport.et
+VEH_M923A1_COVERED      | ResourceName |	{81FDAD5EB644CC3D}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport_covered.et
+VEH_M923A1_TANKER       | ResourceName |	{2BE1F8B9299B67C1}Prefabs/Vehicles/Wheeled/M923A1/M923A1_tanker.et
+VEH_M923A1_COMMAND      | ResourceName |	{36BDCC88B17B3BFA}Prefabs/Vehicles/Wheeled/M923A1/M923A1_command.et
+VEH_URAL4320            | ResourceName |	{4597626AF36C0858}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320.et
+VEH_URAL4320_TRANSPORT  | ResourceName |	{16C1F16C9B053801}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport.et
+VEH_URAL4320_COVERED    | ResourceName |	{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et
+VEH_URAL4320_TANKER     | ResourceName |	{4C81D7ED8F8C0D87}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_tanker.et
+VEH_URAL4320_COMMAND    | ResourceName |	{1BABF6B33DA0AEB6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_command.et
+VEH_M998                | ResourceName |	{5674FAEB9AB7BDD0}Prefabs/Vehicles/Wheeled/M998/M998.et
+VEH_M998_COVERED        | ResourceName |	{B55C6990A6A9411B}Prefabs/Vehicles/Wheeled/M998/M998_covered.et
+VEH_M998_COVERED_LONG   | ResourceName |	{9B1BF9644E0378D6}Prefabs/Vehicles/Wheeled/M998/M998_covered_long.et
+VEH_M1025               | ResourceName |	{4A71F755A4513227}Prefabs/Vehicles/Wheeled/M998/M1025.et
+VEH_M1025_ARMED_EMPTY   | ResourceName |	{B120CDDBEF8DB007}Prefabs/Vehicles/Wheeled/M998/M1025_armed_base.et
+VEH_M1025_ARMED_M2HB    | ResourceName |	{3EA6F47D95867114}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB.et
+VEH_BTR70               | ResourceName |	{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et
+
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
 | :--- | :--- | :---
