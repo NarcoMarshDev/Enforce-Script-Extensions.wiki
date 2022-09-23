@@ -6,4 +6,4 @@ To make sure your mod will work with or without ESE being installed and doesn't 
 // Your ESE additions here...
 #endif
 ```
-
+With this, you can ensure that none of your ESE code will get compiled if it isn't installed, and no errors should occur. (Except one potential scenario, see [this](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki#known-issues)
