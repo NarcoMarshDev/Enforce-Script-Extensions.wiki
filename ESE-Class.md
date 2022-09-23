@@ -1,4 +1,3 @@
-# ESE class
 Category: Static  
 Path: [scripts/Game/ESE.c](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/blob/master/scripts/Game/ESE.c)
 
