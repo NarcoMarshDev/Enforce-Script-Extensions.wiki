@@ -1,4 +1,3 @@
-# ESE_Aliases class
 Category: Static  
 Path: [scripts/Game/ESE_Aliases.c](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/blob/master/scripts/Game/ESE_Aliases.c)
 
