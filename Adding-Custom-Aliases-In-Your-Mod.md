@@ -27,3 +27,4 @@ modded class ESE_Aliases
 }
 #endif
 ```
+If your aliases aren't showing up when you try to access them, make sure that you have duplicated `ESE_Config.c` as `!ESE_Config.c` and enabled `#define ESE_ALIASES_ALL` or whatever specific category your entry comes under.
