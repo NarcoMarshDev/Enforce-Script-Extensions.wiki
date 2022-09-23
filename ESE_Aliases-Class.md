@@ -4,12 +4,16 @@ Path: [scripts/Game/ESE_Aliases.c](https://github.com/NarcoMarshDev/Enforce-Scri
 Collection of aliases for constants and many of the base game resources.
 
 ### Overview
-The aliases in this class cover most of the following:
-- Weapons
-- Attachments
-- Magazines
-- Vehicles
-- Materials
+This class provides easy to access aliases for many of the base game resources, making it easy to reference them in your code as a constant instead of manually finding them and copying their resource name into a new variable in your script. To use this class, make sure `ESE_ALIASES_ALL` or one of the specific ones below are defined in your `!ESE_Config.c` file, and then simply access the constants from anywhere like `ESE_Aliases.WEP_AK74`.
+
+The aliases in this class cover most of the following types, and use the defines on the right to activate if you don't use `ESE_ALIASES_ALL`:
+Category | Define
+| :--- | :---
+Weapons | ESE_ALIASES_WEAPONS
+Attachments | ESE_ALIASES_ATTACHMENTS
+Magazines | ESE_ALIASES_MAGAZINES
+Vehicles | ESE_ALIASES_VEHICLES
+Materials | ESE_ALIASES_MATERIALS
 
 # Constants
 Name | Type | Value
