@@ -4,7 +4,7 @@ Path: [scripts/Game/ESE_Aliases.c](https://github.com/NarcoMarshDev/Enforce-Scri
 Collection of aliases for constants and many of the base game resources.
 
 ### Overview
-This class provides easy to access aliases for many of the base game resources, making it easy to reference them in your code as a constant instead of manually finding them and copying their resource name into a new variable in your script. To use this class, make sure `ESE_ALIASES_ALL` or one of the specific ones below are defined in your `!ESE_Config.c` file, and then simply access the constants from anywhere like `ESE_Aliases.WEP_AK74`.
+This class provides easy to access aliases for many of the base game resources, making it easy to reference them in your code as a constant, instead of manually finding them and copying their resource name into a new variable in your script. To use this class, make sure `ESE_ALIASES_ALL` or one of the specific ones below are defined in your `!ESE_Config.c` file, and then simply access the constants from anywhere like `ESE_Aliases.WEP_AK74`.
 
 The aliases in this class cover most of the following types, and use the defines on the right to activate if you don't use `ESE_ALIASES_ALL`:
 Category | Define
@@ -16,7 +16,8 @@ Vehicles | ESE_ALIASES_VEHICLES
 Materials | ESE_ALIASES_MATERIALS
 
 # Constants
-Name | Type | Value
+### Weapons
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Type | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 | :--- | :--- | :---
 WEP_AK74                | ResourceName |	{FA5C25BF66A53DCF}Prefabs/Weapons/Rifles/AK74/Rifle_AK74.et
 WEP_AK74_GP25           | ResourceName |	{63E8322E2ADD4AA7}Prefabs/Weapons/Rifles/AK74/Rifle_AK74_GP25.et
@@ -43,6 +44,17 @@ WEP_M18_GREEN           | ResourceName |	{D41D22DD1B8E921E}Prefabs/Weapons/Grena
 WEP_M18_RED             | ResourceName |	{3343A055A83CB30D}Prefabs/Weapons/Grenades/M18/Smoke_M18_Red.et
 WEP_M18_VIOLET          | ResourceName |	{14C1A0F061D9DDEE}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet.et
 WEP_M18_YELLOW          | ResourceName |	{9BBDEE253A16CC66}Prefabs/Weapons/Grenades/M18/Smoke_M18_Yellow.et
+
+### Attachments
+Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Type | Value⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+| :--- | :--- | :---
+OPTIC_ARTII             | ResourceName |	{D2018EDB1BBF4C88}Prefabs/Weapons/Attachments/Optics/Optic_ARTII.et
+OPTIC_PSO1              | ResourceName |	{C850A33226B8F9C1}Prefabs/Weapons/Attachments/Optics/Optic_PSO1.et
+UGL_M203                | ResourceName |	{43FDAF3FA0FF2299}Prefabs/Weapons/Attachments/Underbarrel/UGL_M203.et
+UGL_GP25                | ResourceName |	{1ABABE3551512B0A}Prefabs/Weapons/Attachments/Underbarrel/UGL_GP25.et
+BAYONET_M9              | ResourceName |	{A4AF9C38A4179880}Prefabs/Weapons/Attachments/Bayonets/Bayonet_M9.et
+BAYONET_6KH4            | ResourceName |	{C7534F7A79EA3331}Prefabs/Weapons/Attachments/Bayonets/Bayonet_6Kh4.et
+HGUARD_M16A2            | ResourceName |	{FB1A7F5BC7D935E2}Prefabs/Weapons/Attachments/Handguards/Handguard_M16A2/Handguard_M16.et
 
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
