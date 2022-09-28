@@ -4,7 +4,7 @@ After downloading ESE from the workshop [here(on release)](null), simply include
 
 _Workbench -> Options -> Game Project -> Unsorted -> Dependencies_
 
-And adding a new dependency by pressing the `+` icon and copying ESE's project GUID into the new dependency. If you're creating a new project, you can easily include ESE as a dependency by selecting it as one when creating the project.
+And adding a new dependency by pressing the `+` icon and copying ESE's project GUID `5A313B660B04D926` into the new dependency slot. If you're creating a new project, you can easily include ESE as a dependency by selecting it as one when creating the project.
 # Making your ESE config
 Once added as a dependency, all the basic functionality of the library is available as is, if however you want to enable/disable different features you can create a config to do just that.
 
