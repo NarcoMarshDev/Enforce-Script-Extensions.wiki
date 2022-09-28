@@ -11,7 +11,6 @@ Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Retu
 | :--- | :--- | :---
 GetAllChildren (IEntity ent) | array\<IEntity\> | Returns array of all child entities of a given `IEntity`, children must have `Hierarchy` component to be found by this method.
 GetAllChildrenByType (IEntity ent, typename childClass) | array\<IEntity\> | Same as `GetAllChildren()` but only returns children that inherit from the given type.
-DeleteEntity (IEntity ent) | void | Deletes given entity server side, replicating to all connected clients.
 GetPlayerEntity (int playerId) | ChimeraCharacter | Finds player character from given player id, returns null is no entity is found.
 GetLocalPlayerEntity () | ChimeraCharacter | Returns current controlled player character on local machine, returns null if no entity is found.
 GetPlayerId (IEntity ent) | int | Returns integer player id from given controlled entity.
