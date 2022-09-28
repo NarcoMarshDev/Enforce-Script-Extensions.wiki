@@ -11,7 +11,7 @@ Once added as a dependency, all the basic functionality of the library is availa
 Start by navigating to `EnforceScriptExtensions/scripts/Game/ESE_Config.c` and _right click -> Duplicate to 'Your Project'_
 
 Name your duplicate `!ESE_Config_YourModName.c` to ensure it always compiles before anything else, and open it.  
-> NOTE: It's recommended to use your full mod name here to avoid naming conflicts with other mods in the future, eg. `!ESE_Config_WastelandReforged.c`
+> NOTE: It's recommended to use your full mod name here instead of an abbreviation to avoid naming conflicts with other mods in the future, eg. `!ESE_Config_WastelandReforged.c`
 
 In this file are all the `#define` statements for enabling different functionality, and all are explained in the file, but here is a quick reference of the most important ones:
 
