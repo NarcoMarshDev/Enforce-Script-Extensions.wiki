@@ -1,10 +1,10 @@
 ### Overview
 All the global values, functions, etc. of ESE. See list below.
 
-- Variables
-    - bool ESE_IS_INITIALIZED
-- Data Structures
-    - enum ESE_ResourceType
+- [Variables](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/Globals#variables)
+    - [bool ESE_IS_INITIALIZED](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/Globals#bool-ese_is_initialized)
+- [Data Structures](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/Globals#data-structures)
+    - [enum ESE_ResourceType](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/wiki/Globals#enum-ese_resourcetype)
 
 # Variables
 
