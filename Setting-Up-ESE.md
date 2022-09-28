@@ -1,6 +1,6 @@
 Getting ESE set up properly is an important first step to start working with the library, thankfully it is a simple process and here is a step by step guide on how.
 # Downloading and adding to your project
-After downloading ESE from the workshop [here](https://reforger.armaplatform.com/workshop/5A313B660B04D926-EnforceScriptExtensions), simply include it as a dependency in your own project by opening your project and going to:
+After downloading ESE from the workshop [here](https://reforger.armaplatform.com/workshop/5A313B660B04D926-EnforceScriptExtensions) (find in game), simply include it as a dependency in your own project by opening your project and going to:
 
 _Workbench -> Options -> Game Project -> Unsorted -> Dependencies_
 
