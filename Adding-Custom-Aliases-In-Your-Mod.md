@@ -19,7 +19,7 @@ ESE_ALIASES_ATTACHMENTS | Use ADDON_OPTIC_, ADDON_UGL_, ADDON_HGUARD_ or what ma
 ESE_ALIASES_MAGAZINES | ADDON_MAG_MAGAZINENAME_AMMOTYPE
 ESE_ALIASES_EQUIPMENT | ADDON_EQP_EQUIPMENTNAME
 ESE_ALIASES_VEHICLES | ADDON_VEH_VEHICLENAME_VARIANT
-ESE_ALIASES_MATH | ADDON_MATH_CONSTANTNAME
+ESE_ALIASES_OTHER | ADDON_RES_RESOURCENAME
 > Note: The `ADDON_` prefix should be whatever shorthand name or abreviation you use for your addon, e.g. the base game uses the `AR_` prefix for Arma Reforger, my wasteland mod uses `WR_` for Wasteland Reforger, etc. 
 
 All aliases are a `static const ResourceName`, and are created using the `CreateAlias()` method with the path to the resource, and optionally a resource type descriptor using the enum `ESE_ResourceType`.
