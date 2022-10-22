@@ -1,7 +1,7 @@
 Category: Data Structure  
 Path: [scripts/Game/Collections/ESE_DynamicQueue.c](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/blob/master/scripts/Game/Collections/ESE_DynamicQueue.c)
 
-Template class for dynamically sized first-in, first-out array of objects.
+Template class for dynamically sized first-in, first-out collection of objects.
 
 ### Overview
 FIFO data structure with no maximum size or auto dequeuing, oldest element can only be manually dequeued. The raw data behind the scenes is stored in reverse order for optimisation so if wanting to access it directly with `ESE_DynamicQueue.Raw` make sure to account for this.
