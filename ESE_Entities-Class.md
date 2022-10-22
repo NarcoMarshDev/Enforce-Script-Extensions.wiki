@@ -13,7 +13,7 @@ The methods in this class primarily handle the following aspects of working with
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
 | :--- | :--- | :---
-SpawnPrefab (vector origin, ResourceName resName) | IEntity | Spawns `.et` entity prefab at given coordinate vector, and returns reference to created entity.
+SpawnPrefab (vector transform[4], ResourceName resName) | IEntity | Spawns `.et` entity prefab at given transform, and returns reference to created entity.
 SpawnPrefabOnPlayer (int playerId, ResourceName resName) | IEntity | Same as `SpawnPrefab()` but will spawn entity directly on the player referenced by the playerId.
 DeleteEntity (IEntity ent) | void | EDeletes given entity server side, replicating to all connected clients.
 DeleteEntityByRplId (RplId id) | void | Same as `DeleteEntity()` but finds entity based on RplId instead of using a direct reference.
