@@ -4,7 +4,7 @@ Path: [scripts/Game/Collections/ESE_DynamicStack.c](https://github.com/NarcoMars
 Template class for dynamically sized first-in, last-out collection of objects.
 
 ### Overview
-FILO data structure with no maximum size, pushing new entries simply expands the stack size, and popping reduces it. Unlike `ESE_Queue` & `ESE_DynamicQueue`, the raw data from `ESE_DynamicStack.Raw` is store in conventional order and can be iterated over like any other array.
+FILO data structure with no maximum size, pushing new entries simply expands the stack size, and popping reduces it. Unlike `ESE_Queue` & `ESE_DynamicQueue`, the raw data from `ESE_DynamicStack.Raw` is stored in conventional order and can be iterated over like any other array.
 
 Code example of creating a new dynamic stack, pushing values and popping them again:
 ```ruby
@@ -36,7 +36,7 @@ Push (T value) | void | Pushes given value to the top of the stack, increasing t
 Pop () | T | Returns value at the top of the stack and removes it. If stack is empty returns `null`.
 Peek () | T | Returns value at the top of the stack but does not remove it. If stack is empty returns `null`.
 TryPop (out T output) | bool (out T) | Attempts to pop value from top of stack, returns true and outputs value to parameter if value is found. If stack is empty returns false and outputs `null`.
-TryPeek (out T output) | Same as `TryPop()` but does not remove entry from queue if found.
+TryPeek (out T output) | Same as `TryPop()` but does not remove entry from stack if found.
 Contains (T value) | bool | Returns true if given value is found in the stack, false otherwise.
 Clear () | void | Clears the contents of the stack.
 Count () | int | Returns number of elements currently in the stack.
