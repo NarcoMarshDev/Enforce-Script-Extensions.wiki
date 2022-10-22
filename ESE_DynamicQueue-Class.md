@@ -27,7 +27,7 @@ Print(val); // >>> 0
 # Constructor
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Description
 | :--- | :---
-ESE_Queue\<Class T\> (int size) | Constructor, sets max size of the queue.
+ESE_Queue\<Class T\>() | No constructor parameters
 
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
