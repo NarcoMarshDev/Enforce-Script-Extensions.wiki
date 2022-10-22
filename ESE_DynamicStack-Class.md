@@ -8,7 +8,7 @@ FILO data structure with no maximum size, pushing new entries simply expands the
 
 Code example of creating a new dynamic stack, pushing values and popping them again:
 ```ruby
-auto m_Stack = new ESE_Stack<int>(); // create queue with max size of 5
+auto m_Stack = new ESE_Stack<int>(); // no starting size parameter
 for (int i = 0; i < 5; i++)
 {
     m_Stack.Push(i);
