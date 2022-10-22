@@ -27,7 +27,7 @@ Print(val); // >>> 0
 # Constructor
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Description
 | :--- | :---
-ESE_Queue\<Class T\>() | No constructor parameters
+ESE_Queue\<Class T\>() | Template constructor, no other parameters
 
 # Methods
 Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Return⠀⠀⠀⠀⠀ | Description
