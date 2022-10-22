@@ -1,7 +1,7 @@
 Category: Data Structure  
 Path: [scripts/Game/Collections/ESE_Queue.c](https://github.com/NarcoMarshDev/Enforce-Script-Extensions/blob/master/scripts/Game/Collections/ESE_Queue.c)
 
-Template class for statically sized first-in, first-out array of objects.
+Template class for statically sized first-in, first-out collection of objects.
 
 ### Overview
 FIFO data structure with maximum assigned size that automatically dequeues oldest entry when attempting to enqueue new entry above max size. The raw data behind the scenes is stored in reverse order for optimisation so if wanting to access it directly with `ESE_Queue.Raw` make sure to account for this.
