@@ -35,6 +35,6 @@ modded class ESE_Aliases
 }
 #endif
 ```
-> Note: Due to some issue with the enfusion script editor, auto completion doesn't work inside modded classes, so `CreateAlias()` may not seem to exist until compile time.
+> Note: Due to some issue with the workbench script editor, auto completion doesn't work inside modded classes, so `CreateAlias()` may not seem to exist until compile time.
 
 If you have ESE installed and your aliases aren't showing up when you try to access them, make sure that you have duplicated `ESE_Config.c` as `!ESE_Config_YourProjectName.c` and enabled `#define ESE_ALIASES_ALL` or whatever specific category your entry comes under.
