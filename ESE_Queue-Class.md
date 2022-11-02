@@ -35,8 +35,9 @@ Name⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | Retu
 Enqueue (T value) | void | Enqueues entry to the end of the queue, automatically removes oldest entry if no space is left for it.
 Dequeue () | T | Returns oldest entry from the queue and removes it. Returned value will be null if queue is empty.
 Peek () | T | Returns oldest entry from the queue without removing it. Returned value will be null if queue is empty.
+TryEnqueue (T value) | bool | Tries to enqueue new value and will return true if successful, returns false if the queue is full.
 TryDequeue (out T output) | bool (out T) | Attempts to dequeue from the queue, returning true if successful or false if the queue is empty. The value dequeued is outputted as an `out` parameter and will be `null` if empty.
-TryPeek (out T output) | Same as `TryDequeue()` but does not remove entry from queue if found.
+TryPeek (out T output) | bool (out T) | Same as `TryDequeue()` but does not remove entry from queue if found.
 Contains (T value) | bool | Returns true if given value is found in the queue, false otherwise.
 Clear () | void | Clears the contents of the queue.
 Count () | int | Returns number of elements currently in the queue.
