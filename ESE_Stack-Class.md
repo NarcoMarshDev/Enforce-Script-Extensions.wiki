@@ -4,7 +4,7 @@ Path: [scripts/Game/Collections/ESE_Stack.c](https://github.com/NarcoMarshDev/En
 Template class for statically sized first-in, last-out collection of objects.
 
 ### Overview
-FILO data structure with maximum assigned size that disallows new entries to be added once the stack has reached it's max size. Unlike `ESE_Queue` & `ESE_DynamicQueue`, the raw data from `ESE_Stack.Raw` is store in conventional order and can be iterated over like any other array.
+FILO data structure with maximum assigned size that disallows new entries to be added once the stack has reached it's max size. Unlike `ESE_Queue` & `ESE_DynamicQueue`, the raw data from `ESE_Stack.Raw` is stored in conventional order and can be iterated over like any other array.
 
 Code example of creating a new stack, pushing values up to it's max size, and showing it disallowing new entries to be added until one is popped off the stack:
 ```ruby
